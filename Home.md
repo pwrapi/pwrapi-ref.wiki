@@ -1,0 +1,1 @@
+Pwrapi-ref is a reference implementation of the Power API specifications which can be found at http://powerapi.sandia.gov.
